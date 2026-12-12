@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Clima</string>
+
+    <!-- Navegación y acciones principales -->
+    <string name="action_refresh">Actualizar</string>
+    <string name="action_search_city">Buscar ciudad</string>
+    <string name="action_use_my_location">Usar mi ubicación</string>
+    <string name="action_grant_location">Permitir ubicación</string>
+    <string name="action_open_settings">Abrir ajustes</string>
+    <string name="action_enable_gps">Activar GPS</string>
+    <string name="action_close">Cerrar</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="action_view_location_details">Ver acceso de ubicación</string>
+
+    <!-- Estado de acceso a la ubicación -->
+    <string name="location_access_title">Acceso a la ubicación</string>
+    <string name="location_status_precise">Ubicación exacta activa</string>
+    <string name="location_status_approximate">Ubicación aproximada activa</string>
+    <string name="location_status_denied">Permiso denegado</string>
+    <string name="location_status_not_requested">Permiso pendiente</string>
+    <string name="location_status_gps_off">GPS del dispositivo desactivado</string>
+    <string name="location_status_manual_city">Ciudad manual seleccionada</string>
+
+    <string name="location_detail_subtitle">Diagnóstico y permisos del dispositivo</string>
+    <string name="location_permission_label">Permiso del sistema</string>
+    <string name="location_precision_label">Precisión concedida</string>
+    <string name="location_gps_service_label">Servicio de ubicación (GPS)</string>
+    <string name="location_coordinates_label">Coordenadas</string>
+    <string name="location_accuracy_label">Margen de precisión</string>
+    <string name="location_provider_label">Fuente de ubicación</string>
+    <string name="location_updated_label">Última lectura</string>
+
+    <string name="location_precision_fine">Alta precisión (GPS)</string>
+    <string name="location_precision_coarse">Aproximada (red)</string>
+    <string name="location_precision_none">Sin acceso</string>
+    <string name="location_service_enabled">Activado</string>
+    <string name="location_service_disabled">Desactivado</string>
+
+    <!-- Onboarding / solicitud de ubicación -->
+    <string name="location_prompt_title">Consulta el clima de tu zona al instante</string>
+    <string name="location_prompt_body">Clima solicita acceso a tu ubicación en primer plano para mostrar las condiciones meteorológicas exactas, coordenadas y pronóstico local. También puedes buscar cualquier ciudad manualmente.</string>
+    <string name="location_denied_rationale">El permiso de ubicación está denegado. Concédelo para ver tu clima local automático o busca una ciudad manualmente.</string>
+    <string name="location_gps_disabled_hint">Activa los servicios de ubicación en tu dispositivo para detectar tu posición actual.</string>
+
+    <!-- Clima y métricas -->
+    <string name="weather_feels_like">Sensación térmica</string>
+    <string name="weather_humidity">Humedad</string>
+    <string name="weather_wind">Viento</string>
+    <string name="weather_uv_index">Índice UV</string>
+    <string name="weather_pressure">Presión</string>
+    <string name="weather_precipitation">Precipitación</string>
+    <string name="weather_hourly_title">Pronóstico por hora</string>
+    <string name="weather_daily_title">Próximos 7 días</string>
+    <string name="weather_today">Hoy</string>
+    <string name="weather_loading">Obteniendo ubicación y clima…</string>
+    <string name="weather_error_title">No se pudo cargar el clima</string>
+    <string name="search_placeholder">Escribe una ciudad (ej. Madrid, Bogotá, Lima)…</string>
+    <string name="search_empty_hint">Busca cualquier ciudad del mundo para consultar su pronóstico</string>
+    <string name="search_no_results">No se encontraron ciudades con ese nombre</string>
+    <string name="unit_toggle_description">Cambiar unidad de temperatura</string>
+</resources>

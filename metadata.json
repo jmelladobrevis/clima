@@ -1,0 +1,6 @@
+{
+  "name": "Clima",
+  "description": "Aplicación meteorológica en tiempo real con estado detallado y gestión de acceso a la ubicación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
